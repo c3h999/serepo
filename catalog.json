@@ -1,0 +1,105 @@
+{
+  "source": {
+    "name": "serepo",
+    "subtitle": "Персональный Sideload-репозиторий @c3h999",
+    "description": "Нативные iOS-приложения и локализованные сборки для установки через личный сертификат (Feather, ESign, AltStore, SideStore, KSign). Автоматические обновления напрямую из GitHub Releases.",
+    "identifier": "dev.c3h999.serepo",
+    "iconURL": "https://c3h999.github.io/serepo/assets/serepo-icon.png",
+    "headerURL": "https://c3h999.github.io/serepo/assets/serepo-header.png",
+    "website": "https://c3h999.github.io/serepo/",
+    "tintColor": "#1C1C1E",
+    "featuredApps": [
+      "ru.edemperm.app",
+      "com.polytech.schedule.app",
+      "com.soundcloud.TouchApp"
+    ]
+  },
+  "apps": [
+    {
+      "name": "Едем Пермь",
+      "bundleIdentifier": "ru.edemperm.app",
+      "developerName": "c3h999",
+      "subtitle": "Автобусы 530, 175 и 153 на карте в реальном времени",
+      "localizedDescription": "Нативное iOS-приложение на SwiftUI (120 Гц ProMotion) для отслеживания пригородных автобусов Пермского края в реальном времени по данным ГЛОНАСС.\n\n• Маршруты: 530 (Пермь — Добрянка), 175 (Пермь — Полазна), 153 (Пермь — Дивья)\n• Apple Карты (Схема, Гибрид, Спутник) с 35 остановками и прогнозом прибытия\n• Плавное 120 FPS движение 3D-автобусов по полосам дороги\n• Электронное расписание из Полазны и с Автовокзала Перми с обратным отсчётом\n• Погода на карте, выбор темы и 5 фирменных иконок с гербом Перми",
+      "iconURL": "https://c3h999.github.io/serepo/assets/edemperm-icon.png",
+      "tintColor": "#2563EB",
+      "category": "navigation",
+      "minOSVersion": "17.0",
+      "tags": ["120 Гц", "ГЛОНАСС", "Пермь / Полазна"],
+      "repoUrl": "https://github.com/c3h999/EdemPerm",
+      "githubRelease": {
+        "repo": "c3h999/EdemPerm",
+        "assetPattern": "\\.ipa$",
+        "tagPrefix": "v",
+        "maxVersions": 8,
+        "latestBuildVersion": "12"
+      },
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationWhenInUseUsageDescription": "Определение вашего местоположения на карте относительно автобусов и остановок."
+        }
+      }
+    },
+    {
+      "name": "Сессия Политех",
+      "bundleIdentifier": "com.polytech.schedule.app",
+      "developerName": "c3h999",
+      "subtitle": "Расписание сессии ПНИПУ (КС-26-1бзу) + виджеты",
+      "localizedDescription": "Нативное iOS-приложение (SwiftUI + WidgetKit, 120 Гц) в минималистичном стиле Liquid Glass с расписанием сессии в Пермском Политехе.\n\n• Полное расписание по дням с обратным отсчётом до следующей пары и прогрессом сессии\n• Раздельные карточки для всех пар, полные расшифровки типов занятий и корпусов\n• Вкладка «Аттестация» (экзамены и зачёты), заметки и чек-лист подготовки\n• Нативные виджеты на экран «Домой» (S / M / L) и экран блокировки\n• Важно: при подписи в Feather/ESign оставьте включённой подпись расширений (WidgetKit), чтобы виджеты работали.",
+      "iconURL": "https://c3h999.github.io/serepo/assets/polytech-icon.png",
+      "tintColor": "#52525B",
+      "category": "education",
+      "minOSVersion": "17.0",
+      "tags": ["120 Гц", "WidgetKit", "Liquid Glass", "ПНИПУ"],
+      "repoUrl": "https://github.com/c3h999/serepo/releases",
+      "githubRelease": {
+        "repo": "c3h999/serepo",
+        "assetPattern": "PolytechSchedule.*\\.ipa$",
+        "tagPrefix": "polytech-v",
+        "maxVersions": 5,
+        "versionOverrides": {
+          "polytech-v1.3.8": {
+            "version": "1.3",
+            "buildVersion": "8",
+            "displayTag": "v1.3.8"
+          }
+        }
+      },
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "SoundCloud RU",
+      "bundleIdentifier": "com.soundcloud.TouchApp",
+      "developerName": "c3h999 (NexaSC-b5 RU)",
+      "subtitle": "Русифицированный SoundCloud 9.3.0 + NexaSC + 120 Гц",
+      "localizedDescription": "Кастомная русифицированная сборка SoundCloud 9.3.0 (на базе NexaSC-b5) с поддержкой 120 Гц ProMotion и обновлёнными иконками.\n\n• Полная русификация интерфейса с сохранением оригинальной типографики\n• Включена поддержка 120 Гц (CADisableMinimumFrameDurationOnPhone)\n• Заменены 4 альтернативные иконки приложения в настройках (Default, Sunset, Tie Dye, Leopard)\n• Встроенный твик NexaSC-b5",
+      "iconURL": "https://c3h999.github.io/serepo/assets/soundcloud-ru-icon.png",
+      "tintColor": "#FF5500",
+      "category": "entertainment",
+      "minOSVersion": "18.5",
+      "tags": ["120 Гц", "RU перевод", "Кастом иконки", "NexaSC"],
+      "repoUrl": "https://github.com/c3h999/serepo/releases",
+      "githubRelease": {
+        "repo": "c3h999/serepo",
+        "assetPattern": "SoundCloud.*\\.ipa$",
+        "tagPrefix": "soundcloud-ru-v",
+        "maxVersions": 5,
+        "versionOverrides": {
+          "soundcloud-ru-v9.3.0": {
+            "version": "9.3.0",
+            "buildVersion": "1263155",
+            "displayTag": "v9.3.0 RU"
+          }
+        }
+      },
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}
