@@ -1,0 +1,127 @@
+{
+  "name": "serepo",
+  "subtitle": "Персональный Sideload-репозиторий @c3h999",
+  "description": "Нативные iOS-приложения и локализованные сборки для установки через личный сертификат (Feather, ESign, AltStore, SideStore, KSign). Автоматические обновления напрямую из GitHub Releases.",
+  "identifier": "dev.c3h999.serepo",
+  "iconURL": "https://c3h999.github.io/serepo/assets/serepo-icon.png",
+  "headerURL": "https://c3h999.github.io/serepo/assets/serepo-header.png",
+  "website": "https://c3h999.github.io/serepo/",
+  "tintColor": "#1C1C1E",
+  "featuredApps": [
+    "ru.edemperm.app",
+    "com.polytech.schedule.app",
+    "com.soundcloud.TouchApp"
+  ],
+  "generatedAt": "2026-12-24T07:35:55Z",
+  "apps": [
+    {
+      "name": "Едем Пермь",
+      "bundleIdentifier": "ru.edemperm.app",
+      "developerName": "c3h999",
+      "subtitle": "Автобусы 530, 175 и 153 на карте в реальном времени",
+      "localizedDescription": "Нативное iOS-приложение на SwiftUI (120 Гц ProMotion) для отслеживания пригородных автобусов Пермского края в реальном времени по данным ГЛОНАСС.\n\n• Маршруты: 530 (Пермь — Добрянка), 175 (Пермь — Полазна), 153 (Пермь — Дивья)\n• Apple Карты (Схема, Гибрид, Спутник) с 35 остановками и прогнозом прибытия\n• Плавное 120 FPS движение 3D-автобусов по полосам дороги\n• Электронное расписание из Полазны и с Автовокзала Перми с обратным отсчётом\n• Погода на карте, выбор темы и 5 фирменных иконок с гербом Перми",
+      "iconURL": "https://c3h999.github.io/serepo/assets/edemperm-icon.png",
+      "tintColor": "#2563EB",
+      "category": "navigation",
+      "version": "0.5.4",
+      "versionDate": "2026-12-24T07:35:55Z",
+      "versionDescription": "Исправление мелких багов.",
+      "downloadURL": "https://github.com/c3h999/EdemPerm/releases/download/v0.5.4/EdemPerm-v0.5.4.ipa",
+      "size": 1631286,
+      "versions": [
+        {
+          "version": "0.5.4",
+          "date": "2026-12-24T07:35:55Z",
+          "localizedDescription": "Исправление мелких багов.",
+          "downloadURL": "https://github.com/c3h999/EdemPerm/releases/download/v0.5.4/EdemPerm-v0.5.4.ipa",
+          "size": 1631286,
+          "minOSVersion": "17.0",
+          "buildVersion": "12"
+        },
+        {
+          "version": "0.5.3",
+          "date": "2026-12-24T07:26:57Z",
+          "localizedDescription": "Исправление мелких багов.",
+          "downloadURL": "https://github.com/c3h999/EdemPerm/releases/download/v0.5.3/EdemPerm-v0.5.3.ipa",
+          "size": 1630656,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.5.2",
+          "date": "2026-12-24T07:15:31Z",
+          "localizedDescription": "Исправление мелких багов.",
+          "downloadURL": "https://github.com/c3h999/EdemPerm/releases/download/v0.5.2/EdemPerm-v0.5.2.ipa",
+          "size": 1629978,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.5.1",
+          "date": "2026-12-24T06:51:44Z",
+          "localizedDescription": "Исправление мелких багов.",
+          "downloadURL": "https://github.com/c3h999/EdemPerm/releases/download/v0.5.1/EdemPerm-v0.5.1.ipa",
+          "size": 1614349,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.5.0",
+          "date": "2026-12-23T21:35:55Z",
+          "localizedDescription": "Исправление мелких багов.",
+          "downloadURL": "https://github.com/c3h999/EdemPerm/releases/download/v0.5.0/EdemPerm-v0.5.0.ipa",
+          "size": 1579512,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.4.3",
+          "date": "2026-12-23T21:15:50Z",
+          "localizedDescription": "Исправление ошибок.",
+          "downloadURL": "https://github.com/c3h999/EdemPerm/releases/download/v0.4.3/EdemPerm-v0.4.3.ipa",
+          "size": 1578433,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.4.2",
+          "date": "2026-12-23T20:51:40Z",
+          "localizedDescription": "Исправление ошибок.",
+          "downloadURL": "https://github.com/c3h999/EdemPerm/releases/download/v0.4.2/EdemPerm-v0.4.2.ipa",
+          "size": 1576368,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.4.1",
+          "date": "2026-12-23T20:16:30Z",
+          "localizedDescription": "Исправление ошибок.",
+          "downloadURL": "https://github.com/c3h999/EdemPerm/releases/download/v0.4.1/EdemPerm-v0.4.1.ipa",
+          "size": 1576525,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationWhenInUseUsageDescription": "Определение вашего местоположения на карте относительно автобусов и остановок."
+        }
+      },
+      "_meta": {
+        "tags": [
+          "120 Гц",
+          "ГЛОНАСС",
+          "Пермь / Полазна"
+        ],
+        "repoUrl": "https://github.com/c3h999/EdemPerm",
+        "minOSVersion": "17.0",
+        "displayTag": "v0.5.4"
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Едем Пермь v0.5.4",
+      "identifier": "serepo-ru.edemperm.app-0.5.4-2026-12-24",
+      "caption": "Исправление мелких багов.",
+      "date": "2026-12-24T07:35:55Z",
+      "tintColor": "#2563EB",
+      "appID": "ru.edemperm.app",
+      "notify": false
+    }
+  ]
+}
